@@ -98,3 +98,18 @@ uv run ruff check .
 uv run pytest
 uv build
 ```
+
+## Release
+
+The repository includes a GitHub Actions workflow at `.github/workflows/workflow.yaml`
+that publishes to PyPI when you push a tag matching `v*`.
+
+Example:
+
+```bash
+git tag v0.1.0
+git push origin v0.1.0
+```
+
+For publishing to work, configure PyPI Trusted Publishing for the
+`singularcurio/outline-py` GitHub repository.

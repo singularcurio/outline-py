@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Python client and CLI for the Outline API."
 readme = "README.md"
 requires-python = ">=3.12"
+authors = [{name = "Singular Curiosity"}]
 keywords = ["outline", "api", "client", "cli", "markdown", "knowledge-base"]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -13,6 +14,7 @@ classifiers = [
     "Typing :: Typed",
     "Environment :: Console",
 ]
+urls = {Homepage = "https://github.com/singularcurio/outline-py", Repository = "https://github.com/singularcurio/outline-py", Issues = "https://github.com/singularcurio/outline-py/issues"}
 dependencies = [
     "httpx>=0.28.1,<0.29",
     "pydantic>=2.11.3,<3",
