@@ -111,8 +111,8 @@ that publishes to PyPI when you push a tag matching `v*`.
 Example:
 
 ```bash
-git tag v0.1.0
-git push origin v0.1.0
+git tag v0.1.2
+git push origin v0.1.2
 ```
 
 For publishing to work, configure PyPI Trusted Publishing for the
