@@ -1,0 +1,54 @@
+[project]
+name = "outline-py"
+version = "0.1.0"
+description = "Python client and CLI for the Outline API."
+readme = "README.md"
+requires-python = ">=3.12"
+keywords = ["outline", "api", "client", "cli", "markdown", "knowledge-base"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Typing :: Typed",
+    "Environment :: Console",
+]
+dependencies = [
+    "httpx>=0.28.1,<0.29",
+    "pydantic>=2.11.3,<3",
+    "typer>=0.16.0,<0.17",
+    "rich>=14.3.0,<15",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.5,<9",
+    "ruff>=0.11.5,<0.12",
+]
+
+[project.scripts]
+outline-py = "outline_py.cli:app"
+
+[build-system]
+requires = ["hatchling>=1.27.0,<2"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/outline_py"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/outline_py/py.typed" = "outline_py/py.typed"
+"src/outline_py/core/async_http.pyi" = "outline_py/core/async_http.pyi"
+
+[tool.uv]
+package = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
