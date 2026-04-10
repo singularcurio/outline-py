@@ -1,5 +1,5 @@
 [project]
-name = "outline-py"
+name = "outline-python"
 version = "0.1.0"
 description = "Python client and CLI for the Outline API."
 readme = "README.md"

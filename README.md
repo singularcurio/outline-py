@@ -2,6 +2,10 @@
 
 Python client and CLI for the Outline API.
 
+PyPI distribution: `outline-python`
+Import package: `outline_py`
+CLI command: `outline-py`
+
 `outline-py` provides:
 
 - A typed synchronous Python client
@@ -18,7 +22,7 @@ uv sync --extra dev
 For consumers:
 
 ```bash
-pip install outline-py
+pip install outline-python
 ```
 
 ## Setup
